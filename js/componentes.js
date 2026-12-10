@@ -4,7 +4,7 @@
 // =========================================
 (function () {
   // Datos de contacto y redes (cambia aquí cuando tengas los enlaces reales)
-  const PASTOR = 'Benjamín Jordan Estévez';
+  const PASTOR = 'Benjamín Jordan';
   const TELEFONO_MOSTRAR = '+1 809-946-7461';
   const TELEFONO_WHATSAPP = '18099467461';
   const DIRECCION = 'Calle Calixto García 17, Urb. Máximo Gómez, Santo Domingo Norte, R.D.';
@@ -122,7 +122,7 @@
   const pie = `
   <footer id="pie-pagina" class="footer">
     <div class="footer-info">
-      <h3>Pastor: ${PASTOR}</h3>
+      <h3>Pastor ${PASTOR}</h3>
       <p>Teléfono / WhatsApp: <a href="https://wa.me/${TELEFONO_WHATSAPP}" target="_blank" rel="noopener">${TELEFONO_MOSTRAR}</a></p>
       <p><a href="${MAPA_ENLACE}" target="_blank" rel="noopener">${DIRECCION}</a></p>
     </div>
@@ -165,4 +165,9 @@
       a.addEventListener('click', () => nav.classList.remove('abierto'))
     );
   }
+
+  // ---------- Cargar los efectos y animaciones ----------
+  const scriptEfectos = document.createElement('script');
+  scriptEfectos.src = 'js/efectos.js';
+  document.body.appendChild(scriptEfectos);
 })();
